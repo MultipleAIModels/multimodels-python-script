@@ -1,4 +1,4 @@
-# ablitmodels-python
+# Multimodels-python
 
 Runnable **Python** examples for the [ablitmodels](https://ablitmodels.com) API,
 built on the official [`openai`](https://pypi.org/project/openai/) and
