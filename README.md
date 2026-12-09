@@ -153,6 +153,18 @@ The same key also works with Claude Code, Codex, and OpenCode — see the
 - Keep your key secret — `.env` is git-ignored; never commit a real `sk-…` key.
 - Failed requests are not charged.
 
+# AblitModels – Unified AI API for Multiple LLM Models
+
+AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.
+
+## Keywords
+
+AI API, LLM API, Unified AI API, OpenAI Compatible API,
+AI Inference API, LLM Gateway, Open Weight Models,
+Abliterated Models, AI Model Provider, Multi Model API,
+AI Developer Tools, Python AI API, JavaScript AI API,
+Generative AI, AI Agents, Model Routing.
+
 ## License
 
 [MIT](LICENSE)
